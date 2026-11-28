@@ -32,11 +32,6 @@ Website_Traffic.SemanticModel/    # Data model, tables, measures
 2. Double-click `Website_Traffic.pbip` to open it in Power BI Desktop.
 3. If prompted, refresh the data.
 
-## Data Source
-
-- Source: (e.g., Google Analytics export, CSV file, SQL database)
-- Refresh: (manual / scheduled)
-- Notes: (any setup needed, such as updating the file path under Transform data > Data source settings)
 
 ## Key Metrics
 
